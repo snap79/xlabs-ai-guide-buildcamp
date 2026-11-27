@@ -1,0 +1,13 @@
+{
+  "case_id": "debug-services-2",
+  "model": "gpt-4o-mini",
+  "spike_limitation": "The experimental tools use fixed Service-case retrieval: one local search query and read_doc('debug-services').",
+  "tool_calls": [],
+  "returned_document_ids": [],
+  "structured_assessment": null,
+  "usage": null,
+  "error": {
+    "type": "TypeError",
+    "message": "'RunUsage' object is not callable"
+  }
+}

@@ -20,7 +20,7 @@ XLabs AI Guide is a Kubernetes troubleshooting learning assistant. It assesses t
 
 ## Reviewer Evidence
 
-The latest verified GitHub Actions result on `main` ran `make test-offline`: **2 tests passed**. See the [offline-tests workflow run history](https://github.com/snap7979/xlabs-ai-guide-buildcamp/actions/workflows/offline-tests.yml).
+The latest verified GitHub Actions result on `main` ran `make test-offline`: **2 tests passed**. See the [offline-tests workflow run history](https://github.com/snap79/xlabs-ai-guide-buildcamp/actions/workflows/offline-tests.yml).
 
 - **Retrieval:** [Evaluation report](evals/retrieval/EVALUATION_REPORT.md).
 - **Manual and synthetic evaluation:** [Manual evaluation](#week-6-manual-evaluation) and [synthetic evaluation report](evals/synthetic/EVALUATION_REPORT.md).
@@ -56,7 +56,7 @@ The included [Streamlit screenshot](xlabs-ai-guide-streamlit-assessment.png) sho
 Requirements: Python 3.13 or newer, [uv](https://docs.astral.sh/uv/getting-started/installation/), and an OpenAI API key.
 
 ```bash
-git clone https://github.com/snap7979/xlabs-ai-guide-buildcamp.git
+git clone https://github.com/snap79/xlabs-ai-guide-buildcamp.git
 cd xlabs-ai-guide-buildcamp
 cp .env.example .env
 ```
